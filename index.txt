@@ -1,0 +1,19 @@
+Privacy Policy for Caffeinated Cat
+Effective Date: December 31, 2026
+
+This Privacy Policy explains how Gagan Seervi ("we", "our", or "us") handles information when you use the Android game Caffeinated Cat (package name: com.caffeinatedcat.myapp).
+
+1. Information Collection and Use
+We do not collect, store, or process any personally identifiable information (such as your name, email address, phone number, or location). The game may automatically collect anonymous usage data and diagnostic information (such as crash logs and performance metrics) through Google Play / app store services solely to help us improve gameplay, fix bugs, and enhance stability.
+
+2. Third-Party Services
+We do not sell, trade, or share your data with third parties, except as necessary for standard app store functionality (such as Google Play Services) or to comply with applicable legal obligations.
+
+3. Children's Privacy
+Caffeinated Cat is designed to be safe for all ages and does not knowingly collect any personal information from children under 13 (or the applicable age in your jurisdiction).
+
+4. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+
+5. Contact Us
+If you have any questions or concerns about this Privacy Policy, please contact the developer through the contact information listed on the Caffeinated Cat Google Play Store page.
